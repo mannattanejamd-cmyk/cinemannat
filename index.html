@@ -1,21 +1,1291 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cinemannat</title>
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cinemannat__ — Fine Art Prints &amp; Framing (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4EDEA3',
+        'on-primary': '#003824',
+        'primary-container': '#10B981',
+        'on-primary-container': '#002113',
+        'secondary': '#9ED2B5',
+        'on-secondary': '#013824',
+        'secondary-container': '#21523C',
+        'on-secondary-container': '#BAEED1',
+        'tertiary': '#6FFBBE',
+        'on-tertiary': '#003824',
+        'tertiary-container': '#005236',
+        'on-tertiary-container': '#BEFFDB',
+        'accent': '#26C289',
+        'on-accent': '#002113',
+        'success': '#4EDEA3',
+        'on-success': '#003824',
+        'success-container': '#005236',
+        'on-success-container': '#BEFFDB',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#111412',
+        'on-background': '#E1E3DF',
+        'surface': '#111412',
+        'on-surface': '#E1E3DF',
+        'surface-container-lowest': '#0C0F0D',
+        'surface-container-low': '#191C1A',
+        'surface-container': '#1D201E',
+        'surface-container-high': '#282B28',
+        'surface-container-highest': '#323533',
+        'on-surface-variant': '#BBCABF',
+        'outline': '#86948A',
+        'outline-variant': '#3C4A42',
+        'inverse-surface': '#E1E3DF',
+        'inverse-on-surface': '#2E312F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    :root { color-scheme: dark; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #080808; color: #fff; font-family: system-ui, sans-serif; }
-    main { text-align: center; padding: 2rem; }
-    h1 { margin: 0 0 .5rem; letter-spacing: .08em; }
-    p { margin: 0; color: #aaa; }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
   </style>
 </head>
-<body>
-  <main>
-    <h1>CINEMANNAT</h1>
-    <p>Website coming soon</p>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Sticky Mobile Navigation -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+    <div class="px-4 h-14 flex items-center justify-between gap-2">
+      <a href="#top" class="flex items-center gap-2 text-on-surface min-w-0">
+        <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">photo_camera</span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface truncate">cinemannat__</span>
+      </a>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="../studio-upload-pricing/StudioUploadPricing.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant font-body text-label-sm hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">cloud_upload</span>
+          <span data-design-text-token="label-sm">Portal</span>
+        </a>
+
+        <button id="bag-button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md bg-primary text-on-primary font-body text-label-sm hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-sm">Bag (<span id="bag-count" class="tabular-nums">0</span>)</span>
+        </button>
+      </div>
+    </div>
+
+    <nav aria-label="Primary" class="px-4 py-2 border-t border-outline-variant/60 flex items-center gap-5 overflow-x-auto">
+      <a href="#catalog" class="font-body text-label-md text-on-surface hover:text-primary whitespace-nowrap transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-md">Print catalog</span>
+      </a>
+      <a href="#pricing" class="font-body text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-md">Pricing &amp; editions</span>
+      </a>
+      <a href="#about" class="font-body text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-md">Contact</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Editorial Hero -->
+    <section class="px-4 py-8">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-wider">Edition 2025 · Direct from studio</span>
+        </div>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile text-on-surface text-balance">
+          Field studies in light, stillness, and scale.
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Museum-grade archival pigment prints and custom framing across wildlife, landscape, documentary, architectural, portrait, and astrophotography series.
+        </p>
+        <div class="flex flex-col gap-2.5 pt-1">
+          <a href="#catalog" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-primary text-on-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Browse print catalog</span>
+          </a>
+          <a href="#pricing" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">View pricing guide</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inline Studio Owner Upload & Pricing Panel (revealed after password unlock) -->
+    <section id="studio-owner-panel" hidden aria-label="Studio owner upload and pricing manager" class="border-t border-outline-variant bg-surface py-8">
+      <div class="px-4 flex flex-col gap-5">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-sm">Studio unlocked</span>
+            </span>
+            <button id="lock-inline-studio-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant font-body text-label-sm hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span>
+              <span data-design-text-token="label-sm">Lock studio</span>
+            </button>
+          </div>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+            Upload photos &amp; manage pricing
+          </h2>
+        </div>
+
+        <div class="flex flex-col gap-5">
+          <!-- Upload New Photo Form -->
+          <form id="inline-upload-form" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-4">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Add new photograph</h3>
+
+            <div class="flex items-center gap-3">
+              <div class="w-20 aspect-[4/3] bg-surface-container border border-outline-variant rounded-none overflow-hidden shrink-0 flex items-center justify-center">
+                <img id="inline-upload-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrAeNKmT1mBnxhOHb7SvFylvQYgSur9p_VeO8yYGiqSyDD_zgfRxI48hHvwyMnUSgIKMul-5VodDeAoirkS_gyBT5zZ-3lSYvJ22h_UtKk2-eh2XyZZxAvq1QZHehKletg_YMAaSWjIRTkg7NEpEyvlu07d-FPmWxR9dh8tx5exULlX41IhM46Hd8_kUrU__IUdCCp5m8uUww1cZ1RqJJ_Q9ncSYOAYD5lBbyjlRVll37DCgFKD3vGo8LycrpQ" alt="Selected photo preview" class="w-full h-full object-cover hidden">
+                <span id="inline-upload-placeholder" class="material-symbols-outlined text-[22px] text-on-surface-variant" aria-hidden="true">add_photo_alternate</span>
+              </div>
+              <div class="flex flex-col gap-1 min-w-0">
+                <input id="inline-file-input" type="file" accept="image/*" multiple class="hidden">
+                <button id="inline-choose-file-btn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant font-body text-label-md hover:bg-surface-container-low self-start">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">folder_open</span>
+                  <span data-design-text-token="label-md">Choose photos</span>
+                </button>
+                <span id="inline-file-name" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">Select one or multiple photos</span>
+              </div>
+            </div>
+
+            <div id="inline-batch-queue" hidden class="flex flex-col gap-2 border-t border-b border-outline-variant py-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Selected photos &amp; captions</span>
+                <span id="inline-batch-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">0 files</span>
+              </div>
+              <div id="inline-batch-items" class="flex flex-col gap-2"></div>
+            </div>
+
+            <div id="inline-single-fields" class="flex flex-col gap-3">
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Photo title</span>
+                <input id="inline-photo-title" type="text" placeholder="e.g. Himalayan Ridge at Dawn" class="w-full px-3 py-2 rounded-md bg-surface border border-outline-variant text-on-surface font-body text-body-md placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Caption</span>
+                <textarea id="inline-photo-caption" rows="2" placeholder="Write the story, location, or camera note..." class="w-full px-3 py-2 rounded-md bg-surface border border-outline-variant text-on-surface font-body text-body-md placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Genre</span>
+                <select id="inline-photo-genre" class="w-full px-2.5 py-2 rounded-md bg-surface border border-outline-variant text-on-surface font-body text-body-sm focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="wildlife">Wildlife</option>
+                  <option value="landscape">Landscape</option>
+                  <option value="documentary">Documentary</option>
+                  <option value="architectural">Architectural</option>
+                  <option value="portrait">Portrait</option>
+                  <option value="astro">Astrophotography</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Size &amp; edition</span>
+                <input id="inline-photo-spec" type="text" value="16×24 in · Ed. 15" class="w-full px-2.5 py-2 rounded-md bg-surface border border-outline-variant text-on-surface font-mono text-mono-sm focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2">
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface">Print (₹)</span>
+                <input id="inline-print-price" type="number" min="1" required value="2000" class="w-full px-2.5 py-2 rounded-md bg-surface border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface">Normal (₹)</span>
+                <input id="inline-normal-frame-price" type="number" min="1" required value="2000" class="w-full px-2.5 py-2 rounded-md bg-surface border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface">Glass (₹)</span>
+                <input id="inline-glass-frame-price" type="number" min="1" required value="3000" class="w-full px-2.5 py-2 rounded-md bg-surface border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+            </div>
+
+            <button id="inline-publish-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-primary text-on-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cloud_upload</span>
+              <span data-design-text-token="label-lg">Publish to storefront</span>
+            </button>
+          </form>
+
+          <!-- Live Price Editor for Catalog -->
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-3">
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Catalog price manager</h3>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Changes update cards live below</span>
+            </div>
+            <div id="inline-price-list" class="divide-y divide-outline-variant border-t border-outline-variant">
+              <!-- Populated dynamically from #catalog-grid -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Print & Framing Catalog -->
+    <section id="catalog" class="border-t border-outline-variant bg-surface-container-low py-8">
+      <div class="px-4 flex flex-col gap-5">
+        <div class="flex flex-col gap-1">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile text-on-surface">
+            Print &amp; framing catalog
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Select a series or switch between archival prints, normal framing, and glass framing.
+          </p>
+        </div>
+
+        <!-- Format Switcher -->
+        <div class="grid grid-cols-3 p-1 rounded-md bg-surface-container border border-outline-variant w-full" role="group" aria-label="Pricing format">
+          <button type="button" data-format="print" aria-pressed="true" class="format-toggle px-2 py-1.5 rounded-sm bg-surface-container-lowest text-on-surface font-body text-label-sm text-center transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Archival print</span>
+          </button>
+          <button type="button" data-format="normal-frame" aria-pressed="false" class="format-toggle px-2 py-1.5 rounded-sm text-on-surface-variant font-body text-label-sm text-center hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Normal framing</span>
+          </button>
+          <button type="button" data-format="glass-frame" aria-pressed="false" class="format-toggle px-2 py-1.5 rounded-sm text-on-surface-variant font-body text-label-sm text-center hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Glass framing</span>
+          </button>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Photography genres">
+          <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-genre="all" type="button" aria-pressed="true" class="genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-body text-label-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">All series (0)</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-genre="wildlife" type="button" aria-pressed="false" class="genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-body text-label-sm hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Wildlife</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-genre="landscape" type="button" aria-pressed="false" class="genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-body text-label-sm hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Landscape</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-genre="documentary" type="button" aria-pressed="false" class="genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-body text-label-sm hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Documentary</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-genre="architectural" type="button" aria-pressed="false" class="genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-body text-label-sm hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Architectural</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-genre="portrait" type="button" aria-pressed="false" class="genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-body text-label-sm hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Portrait</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-genre="astro" type="button" aria-pressed="false" class="genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-body text-label-sm hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Astrophotography</span>
+          </button>
+        </div>
+
+        <!-- Single-Column Mobile Print Grid -->
+        <div id="catalog-grid" class="grid grid-cols-1 gap-4 items-stretch">
+        </div>
+
+        <div id="catalog-empty-state" class="bg-surface-container-lowest border border-outline-variant rounded-md p-6 text-center flex flex-col items-center gap-2.5">
+          <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">photo_library</span>
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">No photographs published yet</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Unlock <span class="font-medium text-on-surface">Portal</span> above to upload your photographs and set custom print and framing prices.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Pricing & Editions Guide -->
+    <section id="pricing" class="py-8 px-4">
+      <div class="flex flex-col gap-5">
+        <div class="flex flex-col gap-1">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile text-on-surface">
+            Editions &amp; transparent pricing
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Every photograph is available as a signed archival print, with normal framing or museum glass framing.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 items-stretch">
+          <!-- Tier 1: Archival Pigment Print -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-primary rounded-md p-4 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <header class="flex flex-col gap-0.5">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Archival Print</h3>
+                  <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-body text-label-sm">Popular</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Hahnemühle Photo Rag 308gsm</p>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Hand-inspected in the studio, signed and edition-numbered on verso with a certificate of authenticity.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">₹2,000</span>
+              <a href="#catalog" class="px-3.5 py-1.5 rounded-md bg-primary text-on-primary font-body text-label-md hover:bg-primary-container">
+                <span data-design-text-token="label-md">Select</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Tier 2: Normal Framing -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <header class="flex flex-col gap-0.5">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Normal Framing</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Matte Black Wood &amp; Acid-Free Mount</p>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Lightweight classic wooden frame with clean archival backing and clear acrylic front, ready to hang.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">₹2,000</span>
+              <a href="#catalog" class="px-3.5 py-1.5 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant font-body text-label-md hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">Select</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Tier 3: Glass Framing -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <header class="flex flex-col gap-0.5">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Glass Framing</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Solid Ash &amp; 99% UV Anti-Reflective Glass</p>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Museum-grade dry-mounted print behind low-reflection gallery glass, crated and insured for delivery.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">₹3,000</span>
+              <a href="#catalog" class="px-3.5 py-1.5 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant font-body text-label-md hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">Select</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photographer Story at Bottom of Website -->
+    <section aria-label="Photographer journey" class="border-t border-outline-variant bg-surface-container-low">
+      <div class="px-4 py-8">
+        <div class="border-l-2 border-primary pl-4 flex flex-col gap-2">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase tracking-wider">Artist note · cinemannat__</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty leading-relaxed">
+            What started as a curiosity to capture moments slowly became one of the most meaningful ways for me to express myself. My photography journey has grown with me, from experimenting with my camera and capturing little everyday moments to exploring portraits, landscapes, village life, and astrophotography. Being a school photographer gave me opportunities to see stories unfold through my lens, while every new place and experience taught me to look at the world a little differently. I have learnt that photography isn&#39;t just about capturing what something looks like, but about preserving how a moment feels. Every frame holds a little piece of my perspective, and I hope to keep discovering new stories, one photograph at a time.
+          </p>
+        </div>
+      </div>
+    </section>
   </main>
-</body>
-</html>
+
+  <!-- Mobile Footer -->
+  <footer id="about" class="border-t border-outline-variant bg-surface-container-low py-8 px-4">
+    <div class="flex flex-col gap-5">
+      <div class="flex flex-col gap-1.5">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">cinemannat__</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Printed to order on museum cotton rag · Worldwide insured shipping</span>
+        <div class="flex flex-col gap-2 pt-2">
+          <a href="tel:7017083754" class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-on-surface hover:text-primary tabular-nums">
+            <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">call</span>
+            <span data-design-text-token="mono-sm">7017083754</span>
+          </a>
+          <a href="mailto:mannattaneja47@gmail.com" class="inline-flex items-center gap-1.5 font-body text-body-sm text-on-surface hover:text-primary">
+            <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">mail</span>
+            <span data-design-text-token="body-sm">mannattaneja47@gmail.com</span>
+          </a>
+        </div>
+      </div>
+      <div class="pt-4 border-t border-outline-variant flex items-center justify-between gap-3">
+        <button type="button" id="footer-login-btn" class="font-body text-label-md text-primary hover:underline">
+          <span data-design-text-token="label-md">Photographer Studio Login</span>
+        </button>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2025 cinemannat__</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Studio Owner Login Modal -->
+  <div id="studio-login-modal" hidden role="dialog" aria-modal="true" aria-labelledby="login-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/40">
+    <div class="w-full max-w-sm bg-surface-container-lowest border border-outline-variant rounded-md p-5 flex flex-col gap-4">
+      <div class="flex items-start justify-between gap-2">
+        <div class="flex flex-col gap-1">
+          <h2 id="login-modal-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Studio owner sign in</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Only <span class="font-medium text-on-surface">mannattaneja47@gmail.com</span> can upload photos and edit pricing.
+          </p>
+        </div>
+        <button id="close-login-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close sign in dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container-low shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="studio-login-form" class="flex flex-col gap-4">
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Studio password</span>
+          <div class="relative flex items-center">
+            <input id="studio-password-input" type="password" required placeholder="Enter your studio password" class="w-full px-3 py-2 pr-10 rounded-md bg-surface border border-outline-variant text-on-surface font-body text-body-md placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+            <button type="button" id="toggle-pw-vis" aria-label="Show password" class="absolute right-2.5 text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <div id="modal-email-verify-wrap" hidden class="bg-surface-container-low border border-outline-variant rounded-md p-3 flex flex-col gap-2.5">
+          <div class="flex flex-col gap-0.5">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Email verification required</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Verify the 6-digit code sent to <span class="font-medium text-on-surface">mannattaneja47@gmail.com</span>.
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="modal-send-email-btn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md bg-surface-container-lowest text-on-surface border border-outline-variant font-body text-label-sm hover:bg-surface-container">
+              <span class="material-symbols-outlined text-[15px] text-primary" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-sm">Send verification email</span>
+            </button>
+            <span id="modal-email-sent-badge" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-success">Code ready</span>
+          </div>
+          <p id="modal-email-demo-notice" hidden data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant bg-surface border border-outline-variant rounded-sm px-2.5 py-1.5">
+            Preview code: <strong id="modal-demo-otp-value" class="text-on-surface"></strong>
+          </p>
+          <div class="flex items-center gap-2">
+            <input id="modal-email-otp-input" type="text" inputmode="numeric" maxlength="6" placeholder="6-digit code" class="flex-1 min-w-0 px-3 py-1.5 rounded-md bg-surface border border-outline-variant font-mono text-mono-md text-on-surface tabular-nums placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+            <button id="modal-verify-otp-btn" type="button" class="px-3.5 py-1.5 rounded-md bg-primary text-on-primary font-body text-label-md hover:bg-primary-container shrink-0">
+              <span data-design-text-token="label-md">Verify</span>
+            </button>
+          </div>
+          <span id="modal-email-verified-badge" hidden data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-success">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">verified</span>
+            Email verified — enter your new password below
+          </span>
+        </div>
+
+        <div id="set-pw-wrap" hidden class="flex flex-col gap-1">
+          <label class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Confirm new password</span>
+            <input id="studio-password-confirm" type="password" placeholder="Re-enter your chosen password" class="w-full px-3 py-2 rounded-md bg-surface border border-outline-variant text-on-surface font-body text-body-md placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+        </div>
+
+        <p id="login-error" hidden role="alert" data-design-text-token="body-sm" class="font-body text-body-sm text-error">
+          Incorrect password. Try again or set a new studio password below.
+        </p>
+
+        <div id="login-actions" class="flex items-center justify-between gap-2">
+          <button type="button" id="toggle-set-pw" class="font-body text-label-sm text-primary hover:underline">
+            <span data-design-text-token="label-sm">Set / change password</span>
+          </button>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-primary text-on-primary font-body text-label-md hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" id="login-submit-label">Unlock studio</span>
+          </button>
+        </div>
+
+        <div id="login-unlocked-state" hidden class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-success">Verified · Unlocked</span>
+          <button id="open-inline-studio-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-body text-label-md hover:bg-primary-container">
+            <span data-design-text-token="label-md">Open portal</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Full-Screen Image Lightbox -->
+  <div id="image-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title" class="fixed inset-0 z-50 bg-surface-container-lowest/95 flex flex-col justify-between p-4">
+    <div class="flex items-center justify-between gap-3 border-b border-outline-variant pb-3">
+      <div class="flex flex-col gap-0.5 min-w-0">
+        <h2 id="lightbox-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface truncate">Photograph</h2>
+        <span id="lightbox-meta" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">cinemannat__</span>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="lightbox-native-fs" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-surface-container-low border border-outline-variant text-on-surface hover:border-primary transition-colors duration-state-change ease-state-change" aria-label="Toggle browser full screen">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fullscreen</span>
+        </button>
+        <button id="lightbox-close" type="button" class="w-9 h-9 rounded-md bg-surface-container-low border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary transition-colors duration-state-change ease-state-change" aria-label="Close full-screen view">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="relative flex-1 flex items-center justify-center my-3 min-h-0">
+      <button id="lightbox-prev" type="button" class="w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary transition-colors duration-state-change ease-state-change shrink-0 mr-2" aria-label="Previous photograph">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+      </button>
+      <div class="flex items-center justify-center max-h-full max-w-full overflow-hidden">
+        <img id="lightbox-img" src alt class="max-h-[601px] max-w-full w-auto h-auto object-contain rounded-none border border-outline-variant" data-stitch-vh="max-h-[601px]===max-h-[68vh]">
+      </div>
+      <button id="lightbox-next" type="button" class="w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary transition-colors duration-state-change ease-state-change shrink-0 ml-2" aria-label="Next photograph">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+      </button>
+    </div>
+
+    <div class="border-t border-outline-variant pt-3 flex flex-col gap-1.5">
+      <p id="lightbox-caption" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant"></p>
+      <span id="lightbox-price" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums"></span>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="21b044bbbf95b711===../../images/landscape_dolomites.jpg">
+    (function () {
+      let currentFormat = 'print';
+      let currentGenre = 'all';
+      let bagCount = 0;
+
+      const catalogGrid = document.getElementById('catalog-grid');
+      const catalogEmptyState = document.getElementById('catalog-empty-state');
+      const genreChips = document.querySelectorAll('.genre-chip');
+      const formatButtons = document.querySelectorAll('.format-toggle');
+      const bagCountEl = document.getElementById('bag-count');
+      const allSeriesLabel = document.querySelector('.genre-chip[data-genre="all"] span');
+
+      function getCatalogCards() {
+        return Array.from(document.querySelectorAll('.catalog-card'));
+      }
+
+      function updateCatalog() {
+        const cards = getCatalogCards();
+        if (allSeriesLabel) {
+          allSeriesLabel.textContent = 'All series (' + cards.length + ')';
+        }
+        if (catalogEmptyState) {
+          catalogEmptyState.hidden = cards.length > 0;
+        }
+        cards.forEach((card) => {
+          const matchesGenre = currentGenre === 'all' || card.dataset.genre === currentGenre;
+          card.hidden = !matchesGenre;
+
+          const priceEl = card.querySelector('.price-display');
+          if (priceEl) {
+            if (currentFormat === 'normal-frame') {
+              priceEl.textContent = card.dataset.normalFramePrice || card.dataset.printPrice;
+            } else if (currentFormat === 'glass-frame') {
+              priceEl.textContent = card.dataset.glassFramePrice || card.dataset.printPrice;
+            } else {
+              priceEl.textContent = card.dataset.printPrice;
+            }
+          }
+        });
+      }
+
+      genreChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          currentGenre = chip.dataset.genre;
+          genreChips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.className = active
+              ? 'genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-body text-label-sm transition-colors duration-state-change ease-state-change'
+              : 'genre-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-body text-label-sm hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change';
+          });
+          updateCatalog();
+        });
+      });
+
+      formatButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentFormat = btn.dataset.format;
+          formatButtons.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'format-toggle px-2 py-1.5 rounded-sm bg-surface-container-lowest text-on-surface font-body text-label-sm text-center transition-colors duration-state-change ease-state-change'
+              : 'format-toggle px-2 py-1.5 rounded-sm text-on-surface-variant font-body text-label-sm text-center hover:text-on-surface transition-colors duration-state-change ease-state-change';
+          });
+          updateCatalog();
+        });
+      });
+
+      catalogGrid.addEventListener('click', (e) => {
+        const btn = e.target.closest('.add-to-bag');
+        if (!btn) return;
+        bagCount += 1;
+        bagCountEl.textContent = String(bagCount);
+        const span = btn.querySelector('span');
+        const prev = span.textContent;
+        span.textContent = 'Added';
+        setTimeout(() => { span.textContent = prev; }, 1100);
+      });
+
+      // Inline Studio Upload & Pricing Panel
+      const studioPanel = document.getElementById('studio-owner-panel');
+      const lockInlineBtn = document.getElementById('lock-inline-studio-btn');
+      const priceListEl = document.getElementById('inline-price-list');
+      const uploadForm = document.getElementById('inline-upload-form');
+      const fileInput = document.getElementById('inline-file-input');
+      const chooseFileBtn = document.getElementById('inline-choose-file-btn');
+      const fileNameEl = document.getElementById('inline-file-name');
+      const previewImg = document.getElementById('inline-upload-preview');
+      const previewPlaceholder = document.getElementById('inline-upload-placeholder');
+      const titleInput = document.getElementById('inline-photo-title');
+      const captionInput = document.getElementById('inline-photo-caption');
+      const batchQueueEl = document.getElementById('inline-batch-queue');
+      const batchCountEl = document.getElementById('inline-batch-count');
+      const batchItemsEl = document.getElementById('inline-batch-items');
+      const singleFieldsEl = document.getElementById('inline-single-fields');
+      const genreSelect = document.getElementById('inline-photo-genre');
+      const specInput = document.getElementById('inline-photo-spec');
+      const printPriceInput = document.getElementById('inline-print-price');
+      const normalFramePriceInput = document.getElementById('inline-normal-frame-price');
+      const glassFramePriceInput = document.getElementById('inline-glass-frame-price');
+
+      let uploadedDataUrl = '';
+      let pendingUploads = [];
+
+      function renderBatchQueue() {
+        if (!batchQueueEl || !batchItemsEl || !singleFieldsEl) return;
+        if (pendingUploads.length <= 1) {
+          batchQueueEl.hidden = true;
+          singleFieldsEl.hidden = false;
+          batchItemsEl.innerHTML = '';
+          return;
+        }
+        batchQueueEl.hidden = false;
+        singleFieldsEl.hidden = true;
+        if (batchCountEl) batchCountEl.textContent = pendingUploads.length + ' files';
+        batchItemsEl.innerHTML = '';
+        pendingUploads.forEach((entry, idx) => {
+          const row = document.createElement('div');
+          row.className = 'p-2.5 rounded-md bg-surface border border-outline-variant flex items-start gap-2.5';
+          row.innerHTML = `
+            <img src="${entry.imgSrc}" alt="${entry.title}" class="w-12 h-9 object-cover rounded-none border border-outline-variant shrink-0 mt-0.5">
+            <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+              <input type="text" value="${entry.title}" data-batch-idx="${idx}" data-batch-field="title" aria-label="Title for photo ${idx + 1}" placeholder="Photo title" class="batch-field w-full px-2.5 py-1 rounded-sm bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm focus:border-primary focus:ring-1 focus:ring-primary">
+              <input type="text" value="${entry.caption}" data-batch-idx="${idx}" data-batch-field="caption" aria-label="Caption for photo ${idx + 1}" placeholder="Write a caption for this photo..." class="batch-field w-full px-2.5 py-1 rounded-sm bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-sm placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+            </div>
+            <button type="button" data-batch-idx="${idx}" aria-label="Remove ${entry.title} from queue" class="batch-remove-btn p-1.5 rounded-md border border-outline-variant text-error hover:bg-error-container hover:text-on-error-container transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+            </button>
+          `;
+          batchItemsEl.appendChild(row);
+        });
+      }
+
+      if (batchItemsEl) {
+        batchItemsEl.addEventListener('input', (e) => {
+          const field = e.target.closest('.batch-field');
+          if (!field) return;
+          const idx = Number(field.dataset.batchIdx);
+          if (!pendingUploads[idx]) return;
+          pendingUploads[idx][field.dataset.batchField] = field.value;
+        });
+
+        batchItemsEl.addEventListener('click', (e) => {
+          const removeBtn = e.target.closest('.batch-remove-btn');
+          if (!removeBtn) return;
+          const idx = Number(removeBtn.dataset.batchIdx);
+          pendingUploads.splice(idx, 1);
+          if (pendingUploads.length === 0) {
+            uploadedDataUrl = '';
+            previewImg.classList.add('hidden');
+            previewPlaceholder.classList.remove('hidden');
+            fileNameEl.textContent = 'No files chosen';
+          } else {
+            fileNameEl.textContent = pendingUploads.length === 1
+              ? pendingUploads[0].title
+              : pendingUploads.length + ' photos selected';
+          }
+          renderBatchQueue();
+        });
+      }
+
+      function syncSavedWorksFromCards() {
+        try {
+          const cards = getCatalogCards();
+          const saved = cards.map((card) => ({
+            title: card.querySelector('h3')?.textContent || 'Untitled Work',
+            caption: card.dataset.caption || '',
+            genre: card.dataset.genre || 'landscape',
+            spec: card.querySelector('.spec-display')?.textContent || '16×24 in · Ed. 15',
+            printPrice: parseInt((card.dataset.printPrice || '2000').replace(/[^0-9]/g, ''), 10) || 2000,
+            normalFramePrice: parseInt((card.dataset.normalFramePrice || '2000').replace(/[^0-9]/g, ''), 10) || 2000,
+            glassFramePrice: parseInt((card.dataset.glassFramePrice || '3000').replace(/[^0-9]/g, ''), 10) || 3000,
+            imgSrc: card.querySelector('img')?.getAttribute('src') || ''
+          }));
+          localStorage.setItem('cinemannat_custom_works', JSON.stringify(saved));
+        } catch (_) {}
+      }
+
+      function renderPriceManagerList() {
+        if (!priceListEl) return;
+        priceListEl.innerHTML = '';
+        const cards = getCatalogCards();
+        if (cards.length === 0) {
+          priceListEl.innerHTML = `<p data-design-text-token="body-sm" class="py-4 font-body text-body-sm text-on-surface-variant">No published photographs yet. Upload photos above to manage pricing or remove them.</p>`;
+          return;
+        }
+        cards.forEach((card, idx) => {
+          const title = card.querySelector('h3')?.textContent || 'Untitled';
+          const imgSrc = card.querySelector('img')?.getAttribute('src') || '';
+          const printVal = parseInt((card.dataset.printPrice || '2000').replace(/[^0-9]/g, ''), 10) || 2000;
+          const normalFrameVal = parseInt((card.dataset.normalFramePrice || '2000').replace(/[^0-9]/g, ''), 10) || 2000;
+          const glassFrameVal = parseInt((card.dataset.glassFramePrice || '3000').replace(/[^0-9]/g, ''), 10) || 3000;
+
+          const row = document.createElement('div');
+          row.className = 'py-3 flex flex-col gap-2.5';
+          row.innerHTML = `
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <img src="${imgSrc}" alt="${title}" class="w-10 h-8 object-cover rounded-none border border-outline-variant shrink-0">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface truncate">${title}</span>
+              </div>
+              <button type="button" data-idx="${idx}" aria-label="Unupload ${title}" class="inline-remove-work inline-flex items-center gap-1 px-2.5 py-1 rounded-sm border border-outline-variant text-error font-body text-label-sm hover:bg-error-container hover:text-on-error-container transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">delete</span>
+                <span>Remove</span>
+              </button>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <label class="flex flex-col gap-0.5">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Print ₹</span>
+                <input type="number" min="1" value="${printVal}" data-idx="${idx}" data-kind="print" aria-label="Print price for ${title}" class="inline-price-edit w-full px-2 py-1 rounded-sm bg-surface border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-0.5">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Normal ₹</span>
+                <input type="number" min="1" value="${normalFrameVal}" data-idx="${idx}" data-kind="normal-frame" aria-label="Normal framing price for ${title}" class="inline-price-edit w-full px-2 py-1 rounded-sm bg-surface border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-0.5">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Glass ₹</span>
+                <input type="number" min="1" value="${glassFrameVal}" data-idx="${idx}" data-kind="glass-frame" aria-label="Glass framing price for ${title}" class="inline-price-edit w-full px-2 py-1 rounded-sm bg-surface border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+            </div>
+          `;
+          priceListEl.appendChild(row);
+        });
+      }
+
+      if (priceListEl) {
+        priceListEl.addEventListener('input', (e) => {
+          const input = e.target.closest('.inline-price-edit');
+          if (!input) return;
+          const cards = getCatalogCards();
+          const card = cards[Number(input.dataset.idx)];
+          if (!card) return;
+          const val = Math.max(1, Number(input.value) || 0);
+          if (input.dataset.kind === 'print') {
+            card.dataset.printPrice = '₹' + val.toLocaleString('en-IN');
+          } else if (input.dataset.kind === 'normal-frame') {
+            card.dataset.normalFramePrice = '₹' + val.toLocaleString('en-IN');
+          } else if (input.dataset.kind === 'glass-frame') {
+            card.dataset.glassFramePrice = '₹' + val.toLocaleString('en-IN');
+          }
+          updateCatalog();
+          syncSavedWorksFromCards();
+        });
+
+        priceListEl.addEventListener('click', (e) => {
+          const removeBtn = e.target.closest('.inline-remove-work');
+          if (!removeBtn) return;
+          const cards = getCatalogCards();
+          const card = cards[Number(removeBtn.dataset.idx)];
+          if (!card) return;
+          card.remove();
+          syncSavedWorksFromCards();
+          updateCatalog();
+          renderPriceManagerList();
+        });
+      }
+
+      function createCatalogCard(item) {
+        const genreLabels = {
+          wildlife: 'Wildlife',
+          landscape: 'Landscape',
+          documentary: 'Documentary',
+          architectural: 'Architectural',
+          portrait: 'Portrait',
+          astro: 'Astrophotography'
+        };
+        const printFormatted = Number(item.printPrice || 2000).toLocaleString('en-IN');
+        const normalFrameFormatted = Number(item.normalFramePrice || 2000).toLocaleString('en-IN');
+        const glassFrameFormatted = Number(item.glassFramePrice || 3000).toLocaleString('en-IN');
+        const captionMarkup = item.caption
+          ? `<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-1">${item.caption}</p>`
+          : '';
+        const article = document.createElement('article');
+        article.setAttribute('data-component-id', 'card-elevated');
+        article.setAttribute('data-component-type', 'card');
+        article.setAttribute('data-component-variant', 'elevated');
+        article.dataset.genre = item.genre;
+        article.dataset.printPrice = '₹' + printFormatted;
+        article.dataset.normalFramePrice = '₹' + normalFrameFormatted;
+        article.dataset.glassFramePrice = '₹' + glassFrameFormatted;
+        article.dataset.caption = item.caption || '';
+        article.className = 'catalog-card h-full bg-surface-container-lowest border border-outline-variant rounded-none flex flex-col';
+        article.innerHTML = `
+          <button type="button" class="catalog-image-trigger group relative aspect-[4/3] w-full bg-surface-container overflow-hidden block cursor-zoom-in text-left" aria-label="View ${item.title} in full screen">
+            <img src="${item.imgSrc}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]">
+            <span class="absolute bottom-2 right-2 inline-flex items-center gap-1 px-2 py-1 rounded-md bg-surface-container-lowest/90 border border-outline-variant text-on-surface font-body text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">fullscreen</span>
+              <span>Full screen</span>
+            </span>
+          </button>
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <header class="flex items-baseline justify-between gap-2">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">${item.title}</h3>
+                <span data-design-text-token="mono-md" class="price-display font-mono text-mono-md text-on-surface tabular-nums">₹${printFormatted}</span>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">${genreLabels[item.genre] || 'Series'} · cinemannat__, 2025</p>
+              ${captionMarkup}
+            </div>
+            <div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+              <span data-design-text-token="mono-sm" class="spec-display font-mono text-mono-sm text-on-surface-variant tabular-nums">${item.spec}</span>
+              <button type="button" class="add-to-bag px-3.5 py-1.5 rounded-md bg-primary text-on-primary font-body text-label-md hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Add to bag</span>
+              </button>
+            </div>
+          </div>
+        `;
+        return article;
+      }
+
+      if (chooseFileBtn && fileInput) {
+        chooseFileBtn.addEventListener('click', () => fileInput.click());
+        fileInput.addEventListener('change', () => {
+          const files = fileInput.files ? Array.from(fileInput.files) : [];
+          if (files.length === 0) return;
+          pendingUploads = [];
+          fileNameEl.textContent = files.length === 1 ? files[0].name : files.length + ' photos selected';
+          if (files.length === 1 && !titleInput.value.trim()) {
+            titleInput.value = files[0].name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ');
+          }
+          files.forEach((file, idx) => {
+            const cleanTitle = file.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ');
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+              if (ev.target && ev.target.result) {
+                const dataUrl = ev.target.result;
+                if (idx === 0) {
+                  uploadedDataUrl = dataUrl;
+                  previewImg.src = dataUrl;
+                  previewImg.classList.remove('hidden');
+                  previewPlaceholder.classList.add('hidden');
+                }
+                pendingUploads.push({ title: cleanTitle, caption: '', imgSrc: dataUrl });
+                renderBatchQueue();
+              }
+            };
+            reader.readAsDataURL(file);
+          });
+        });
+      }
+
+      if (uploadForm) {
+        uploadForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const baseGenre = genreSelect.value;
+          const baseSpec = specInput.value.trim() || '16×24 in · Ed. 15';
+          const basePrint = Math.max(1, Number(printPriceInput.value) || 2000);
+          const baseNormalFrame = Math.max(1, Number(normalFramePriceInput?.value) || 2000);
+          const baseGlassFrame = Math.max(1, Number(glassFramePriceInput?.value) || 3000);
+
+          const itemsToPublish = pendingUploads.length > 1
+            ? pendingUploads.map((entry) => ({
+                title: (entry.title || '').trim() || 'Untitled Work',
+                caption: (entry.caption || '').trim(),
+                genre: baseGenre,
+                spec: baseSpec,
+                printPrice: basePrint,
+                normalFramePrice: baseNormalFrame,
+                glassFramePrice: baseGlassFrame,
+                imgSrc: entry.imgSrc
+              }))
+            : [{
+                title: titleInput.value.trim() || (pendingUploads[0]?.title || 'Untitled Work'),
+                caption: captionInput ? captionInput.value.trim() : '',
+                genre: baseGenre,
+                spec: baseSpec,
+                printPrice: basePrint,
+                normalFramePrice: baseNormalFrame,
+                glassFramePrice: baseGlassFrame,
+                imgSrc: (pendingUploads[0]?.imgSrc) || uploadedDataUrl || 'https://lh3.googleusercontent.com/aida/ALJJyrAeNKmT1mBnxhOHb7SvFylvQYgSur9p_VeO8yYGiqSyDD_zgfRxI48hHvwyMnUSgIKMul-5VodDeAoirkS_gyBT5zZ-3lSYvJ22h_UtKk2-eh2XyZZxAvq1QZHehKletg_YMAaSWjIRTkg7NEpEyvlu07d-FPmWxR9dh8tx5exULlX41IhM46Hd8_kUrU__IUdCCp5m8uUww1cZ1RqJJ_Q9ncSYOAYD5lBbyjlRVll37DCgFKD3vGo8LycrpQ'
+              }];
+
+          itemsToPublish.slice().reverse().forEach((newItem) => {
+            catalogGrid.prepend(createCatalogCard(newItem));
+          });
+          try {
+            const existing = JSON.parse(localStorage.getItem('cinemannat_custom_works') || '[]');
+            const updated = [...itemsToPublish, ...existing].slice(0, 24);
+            localStorage.setItem('cinemannat_custom_works', JSON.stringify(updated));
+          } catch (_) {}
+          updateCatalog();
+          renderPriceManagerList();
+          uploadForm.reset();
+          specInput.value = '16×24 in · Ed. 15';
+          printPriceInput.value = '2000';
+          if (normalFramePriceInput) normalFramePriceInput.value = '2000';
+          if (glassFramePriceInput) glassFramePriceInput.value = '3000';
+          uploadedDataUrl = '';
+          pendingUploads = [];
+          renderBatchQueue();
+          previewImg.classList.add('hidden');
+          previewPlaceholder.classList.remove('hidden');
+          fileNameEl.textContent = itemsToPublish.length > 1
+            ? itemsToPublish.length + ' photos published to catalog!'
+            : 'Published to catalog below!';
+        });
+      }
+
+      try {
+        const savedWorks = JSON.parse(localStorage.getItem('cinemannat_custom_works') || '[]');
+        if (Array.isArray(savedWorks)) {
+          savedWorks.slice().reverse().forEach((item) => {
+            catalogGrid.prepend(createCatalogCard(item));
+          });
+          updateCatalog();
+        }
+      } catch (_) {}
+
+      // Studio Owner Login Modal
+      const loginModal = document.getElementById('studio-login-modal');
+      const closeLoginBtn = document.getElementById('close-login-modal');
+      const footerLoginBtn = document.getElementById('footer-login-btn');
+      const headerStudioLink = document.querySelector('a[href="../studio-upload-pricing/StudioUploadPricing.html"]');
+      const loginForm = document.getElementById('studio-login-form');
+      const pwInput = document.getElementById('studio-password-input');
+      const pwConfirm = document.getElementById('studio-password-confirm');
+      const setPwWrap = document.getElementById('set-pw-wrap');
+      const toggleSetPw = document.getElementById('toggle-set-pw');
+      const togglePwVis = document.getElementById('toggle-pw-vis');
+      const loginError = document.getElementById('login-error');
+      const submitLabel = document.getElementById('login-submit-label');
+      const loginActions = document.getElementById('login-actions');
+      const unlockedState = document.getElementById('login-unlocked-state');
+      const openInlineStudioBtn = document.getElementById('open-inline-studio-btn');
+
+      let isSettingPw = false;
+
+      function getStoredPassword() {
+        try {
+          return localStorage.getItem('kestrel_studio_pw') || '';
+        } catch (_) {
+          return '';
+        }
+      }
+
+      function saveStoredPassword(val) {
+        try {
+          localStorage.setItem('kestrel_studio_pw', val);
+          sessionStorage.setItem('kestrel_studio_unlocked', 'true');
+        } catch (_) {}
+      }
+
+      function showInlineStudioPanel() {
+        loginModal.hidden = true;
+        studioPanel.hidden = false;
+        renderPriceManagerList();
+        studioPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      function openLoginModal(e) {
+        if (e) e.preventDefault();
+        try {
+          if (sessionStorage.getItem('kestrel_studio_unlocked') === 'true') {
+            showInlineStudioPanel();
+            return;
+          }
+        } catch (_) {}
+        const modalEmailVerifyWrap = document.getElementById('modal-email-verify-wrap');
+        const modalEmailSentBadge = document.getElementById('modal-email-sent-badge');
+        const modalEmailDemoNotice = document.getElementById('modal-email-demo-notice');
+        const modalEmailOtpInput = document.getElementById('modal-email-otp-input');
+        const modalEmailVerifiedBadge = document.getElementById('modal-email-verified-badge');
+        loginError.hidden = true;
+        unlockedState.hidden = true;
+        loginActions.hidden = false;
+        const hasPw = getStoredPassword().length > 0;
+        isSettingPw = !hasPw;
+        setPwWrap.hidden = !isSettingPw;
+        if (modalEmailVerifyWrap) modalEmailVerifyWrap.hidden = true;
+        if (modalEmailSentBadge) modalEmailSentBadge.hidden = true;
+        if (modalEmailDemoNotice) modalEmailDemoNotice.hidden = true;
+        if (modalEmailVerifiedBadge) modalEmailVerifiedBadge.hidden = true;
+        if (modalEmailOtpInput) modalEmailOtpInput.value = '';
+        submitLabel.textContent = isSettingPw ? 'Save password & unlock' : 'Unlock studio';
+        loginModal.hidden = false;
+        pwInput.focus();
+      }
+
+      const modalEmailVerifyWrap = document.getElementById('modal-email-verify-wrap');
+      const modalSendEmailBtn = document.getElementById('modal-send-email-btn');
+      const modalEmailSentBadge = document.getElementById('modal-email-sent-badge');
+      const modalEmailDemoNotice = document.getElementById('modal-email-demo-notice');
+      const modalDemoOtpValue = document.getElementById('modal-demo-otp-value');
+      const modalEmailOtpInput = document.getElementById('modal-email-otp-input');
+      const modalVerifyOtpBtn = document.getElementById('modal-verify-otp-btn');
+      const modalEmailVerifiedBadge = document.getElementById('modal-email-verified-badge');
+      let modalActiveOtp = '';
+      let modalEmailVerified = false;
+
+      if (headerStudioLink) headerStudioLink.addEventListener('click', openLoginModal);
+      if (footerLoginBtn) footerLoginBtn.addEventListener('click', openLoginModal);
+      if (openInlineStudioBtn) openInlineStudioBtn.addEventListener('click', showInlineStudioPanel);
+      if (lockInlineBtn) {
+        lockInlineBtn.addEventListener('click', () => {
+          try { sessionStorage.removeItem('kestrel_studio_unlocked'); } catch (_) {}
+          studioPanel.hidden = true;
+        });
+      }
+      closeLoginBtn.addEventListener('click', () => { loginModal.hidden = true; });
+
+      togglePwVis.addEventListener('click', () => {
+        const show = pwInput.type === 'password';
+        pwInput.type = show ? 'text' : 'password';
+        pwConfirm.type = show ? 'text' : 'password';
+      });
+
+      toggleSetPw.addEventListener('click', () => {
+        isSettingPw = !isSettingPw;
+        const hasExistingPw = getStoredPassword().length > 0;
+        modalEmailVerified = !hasExistingPw;
+        modalActiveOtp = '';
+        setPwWrap.hidden = !isSettingPw;
+        if (modalEmailVerifyWrap) modalEmailVerifyWrap.hidden = !(isSettingPw && hasExistingPw);
+        if (modalEmailSentBadge) modalEmailSentBadge.hidden = true;
+        if (modalEmailDemoNotice) modalEmailDemoNotice.hidden = true;
+        if (modalEmailVerifiedBadge) modalEmailVerifiedBadge.hidden = true;
+        if (modalEmailOtpInput) modalEmailOtpInput.value = '';
+        loginError.hidden = true;
+        submitLabel.textContent = isSettingPw ? 'Save password & unlock' : 'Unlock studio';
+      });
+
+      if (modalSendEmailBtn) {
+        modalSendEmailBtn.addEventListener('click', () => {
+          modalActiveOtp = String(Math.floor(100000 + Math.random() * 900000));
+          modalEmailVerified = false;
+          modalEmailSentBadge.hidden = false;
+          modalDemoOtpValue.textContent = modalActiveOtp;
+          modalEmailDemoNotice.hidden = false;
+          modalEmailVerifiedBadge.hidden = true;
+          loginError.hidden = true;
+          const subject = encodeURIComponent('cinemannat__ Studio Password Reset Code');
+          const body = encodeURIComponent('Your 6-digit verification code to change your studio password is: ' + modalActiveOtp);
+          const mailLink = document.createElement('a');
+          mailLink.href = 'mailto:mannattaneja47@gmail.com?subject=' + subject + '&body=' + body;
+          mailLink.click();
+        });
+      }
+
+      if (modalVerifyOtpBtn) {
+        modalVerifyOtpBtn.addEventListener('click', () => {
+          if (modalActiveOtp && modalEmailOtpInput.value.trim() === modalActiveOtp) {
+            modalEmailVerified = true;
+            modalEmailVerifiedBadge.hidden = false;
+            loginError.hidden = true;
+          } else {
+            modalEmailVerified = false;
+            modalEmailVerifiedBadge.hidden = true;
+            loginError.textContent = 'Invalid verification code. Send a code to mannattaneja47@gmail.com and enter it above.';
+            loginError.hidden = false;
+          }
+        });
+      }
+
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const entered = pwInput.value.trim();
+        if (!entered) return;
+
+        if (isSettingPw) {
+          const hasExistingPw = getStoredPassword().length > 0;
+          if (hasExistingPw && !modalEmailVerified) {
+            loginError.textContent = 'Email verification required. Verify the 6-digit code sent to mannattaneja47@gmail.com first.';
+            loginError.hidden = false;
+            return;
+          }
+          if (entered !== pwConfirm.value.trim()) {
+            loginError.textContent = 'Passwords do not match. Please re-enter.';
+            loginError.hidden = false;
+            return;
+          }
+          saveStoredPassword(entered);
+          loginError.hidden = true;
+          loginActions.hidden = true;
+          unlockedState.hidden = false;
+          showInlineStudioPanel();
+          return;
+        }
+
+        const saved = getStoredPassword();
+        if (saved && entered === saved) {
+          try { sessionStorage.setItem('kestrel_studio_unlocked', 'true'); } catch (_) {}
+          loginError.hidden = true;
+          loginActions.hidden = true;
+          unlockedState.hidden = false;
+          showInlineStudioPanel();
+        } else {
+          loginError.textContent = 'Incorrect password. Try again or set a new studio password.';
+          loginError.hidden = false;
+        }
+      });
+
+      // Full-Screen Image Lightbox
+      const lightbox = document.getElementById('image-lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxMeta = document.getElementById('lightbox-meta');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxPrice = document.getElementById('lightbox-price');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxPrev = document.getElementById('lightbox-prev');
+      const lightboxNext = document.getElementById('lightbox-next');
+      const lightboxNativeFs = document.getElementById('lightbox-native-fs');
+      let lightboxIndex = -1;
+
+      function getVisibleCards() {
+        return getCatalogCards().filter((c) => !c.hidden);
+      }
+
+      function renderLightboxCard(idx) {
+        const cards = getVisibleCards();
+        if (cards.length === 0) return;
+        lightboxIndex = ((idx % cards.length) + cards.length) % cards.length;
+        const card = cards[lightboxIndex];
+        const img = card.querySelector('img');
+        const title = card.querySelector('h3')?.textContent || 'Untitled';
+        const meta = card.querySelector('p')?.textContent || 'cinemannat__';
+        const caption = card.dataset.caption || '';
+        const printPrice = card.dataset.printPrice || '₹2,000';
+        const normalFramePrice = card.dataset.normalFramePrice || '₹2,000';
+        const glassFramePrice = card.dataset.glassFramePrice || '₹3,000';
+
+        if (lightboxImg && img) {
+          lightboxImg.src = img.getAttribute('src') || '';
+          lightboxImg.alt = img.getAttribute('alt') || title;
+        }
+        if (lightboxTitle) lightboxTitle.textContent = title;
+        if (lightboxMeta) lightboxMeta.textContent = meta;
+        if (lightboxCaption) {
+          lightboxCaption.textContent = caption;
+          lightboxCaption.hidden = !caption;
+        }
+        if (lightboxPrice) {
+          lightboxPrice.textContent = `Print ${printPrice} · Normal ${normalFramePrice} · Glass ${glassFramePrice}`;
+        }
+        if (lightboxPrev) lightboxPrev.hidden = cards.length <= 1;
+        if (lightboxNext) lightboxNext.hidden = cards.length <= 1;
+      }
+
+      function openLightboxForCard(card) {
+        const cards = getVisibleCards();
+        const idx = cards.indexOf(card);
+        if (idx === -1) return;
+        renderLightboxCard(idx);
+        if (lightbox) {
+          lightbox.hidden = false;
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeLightbox() {
+        if (document.fullscreenElement) {
+          document.exitFullscreen().catch(() => {});
+        }
+        if (lightbox) lightbox.hidden = true;
+        document.body.style.overflow = '';
+      }
+
+      if (catalogGrid) {
+        catalogGrid.addEventListener('click', (e) => {
+          const trigger = e.target.closest('.catalog-image-trigger');
+          if (!trigger) return;
+          const card = trigger.closest('.catalog-card');
+          if (card) openLightboxForCard(card);
+        });
+      }
+
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+      if (lightboxPrev) lightboxPrev.addEventListener('click', () => renderLightboxCard(lightboxIndex - 1));
+      if (lightboxNext) lightboxNext.addEventListener('click', () => renderLightboxCard(lightboxIndex + 1));
+      if (lightbox) {
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+      if (lightboxNativeFs && lightbox) {
+        lightboxNativeFs.addEventListener('click', () => {
+          if (!document.fullscreenElement) {
+            lightbox.requestFullscreen?.().catch(() => {});
+          } else {
+            document.exitFullscreen?.().catch(() => {});
+          }
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox || lightbox.hidden) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') renderLightboxCard(lightboxIndex - 1);
+        if (e.key === 'ArrowRight') renderLightboxCard(lightboxIndex + 1);
+      });
+    })();
+  </script>
+
+
+</body></html>
